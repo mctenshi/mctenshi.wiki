@@ -1,1 +1,1 @@
-Welcome to the mctenshi wiki!
+[AWS](AWS)
