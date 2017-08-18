@@ -18,3 +18,4 @@ at tryModuleLoad (module.js:446:12)
 at Function.Module._load (module.js:438:3)
 ```
 
+https://github.com/serverless/serverless/issues/4075
