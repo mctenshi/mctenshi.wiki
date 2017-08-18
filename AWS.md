@@ -1,2 +1,2 @@
- * [Elastic Beanstalk](Elastic Beanstalk)
+ * [Elastic Beanstalk](Elastic-Beanstalk)
  * [serverless](serverless)
